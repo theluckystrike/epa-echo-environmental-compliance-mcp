@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/epa-echo-environmental-compliance-mcp",
   "title": "EPA ECHO Environmental Compliance MCP",
   "description": "Live U.S. EPA ECHO facility compliance, Clean Air/Water/RCRA permits, violations, and enforcement.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/epa-echo-environmental-compliance-mcp",
     "source": "github"
